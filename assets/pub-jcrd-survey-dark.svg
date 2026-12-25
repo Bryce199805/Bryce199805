@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="156" viewBox="0 0 900 156" role="img" aria-label="JCRD 2026 Survey Publication: Knowledge Distillation in Visual Algorithms: A Survey">
+  <defs>
+    <linearGradient id="railGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3FB950"/>
+      <stop offset="100%" stop-color="#58A6FF"/>
+    </linearGradient>
+    <linearGradient id="venueGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2EA043"/>
+      <stop offset="100%" stop-color="#58A6FF"/>
+    </linearGradient>
+    <linearGradient id="subAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7EE787"/>
+      <stop offset="100%" stop-color="#79C0FF"/>
+    </linearGradient>
+    <radialGradient id="cardGlow" cx="92%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#3FB950" stop-opacity="0.20"/>
+      <stop offset="55%" stop-color="#58A6FF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect width="900" height="156" rx="14"/>
+    </clipPath>
+    <style>
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .pulse-dot { animation: pulseDot 2.2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="900" height="156" fill="#0D1117"/>
+    <rect x="0.75" y="0.75" width="898.5" height="154.5" rx="13.5" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
+    <rect width="900" height="156" fill="url(#cardGlow)"/>
+    <rect x="0" y="0" width="6" height="156" fill="url(#railGrad)"/>
+  </g>
+
+  <!-- Top Row: Venue Pill & Paper CTA -->
+  <rect x="28" y="20" width="98" height="24" rx="12" fill="url(#venueGrad)"/>
+  <text x="77" y="36" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" letter-spacing="0.6" fill="#FFFFFF">JCRD 2026</text>
+
+  <text x="140" y="36" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.0" fill="#8B949E">TOP JOURNAL SURVEY · CCF-A (CN) · EI INDEXED</text>
+
+  <circle cx="766" cy="32" r="3.8" fill="#3FB950" class="pulse-dot"/>
+  <text x="778" y="36" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#58A6FF">READ PAPER ↗</text>
+
+  <!-- Paper Title & Citation -->
+  <text x="28" y="72" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#E6EDF3">Knowledge Distillation in Visual Algorithms: A Survey</text>
+  <text x="28" y="97" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="url(#subAccent)">Journal of Computer Research and Development · 2026, 63(1): 90–122</text>
+
+  <!-- Bottom Metadata Chips -->
+  <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">
+    <rect x="28" y="114" width="96" height="24" rx="6" fill="#3FB950" fill-opacity="0.12" stroke="#3FB950" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="76" y="130" text-anchor="middle" fill="#7EE787">EI Indexed</text>
+
+    <rect x="132" y="114" width="142" height="24" rx="6" fill="#58A6FF" fill-opacity="0.12" stroke="#58A6FF" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="203" y="130" text-anchor="middle" fill="#79C0FF">Visual Algorithms</text>
+
+    <rect x="282" y="114" width="166" height="24" rx="6" fill="#A371F7" fill-opacity="0.12" stroke="#A371F7" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="365" y="130" text-anchor="middle" fill="#D2A8FF">Knowledge Distillation</text>
+  </g>
+
+  <text x="872" y="130" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#8B949E">DOI: 10.7544/issn1000-1239.202440694</text>
+</svg>

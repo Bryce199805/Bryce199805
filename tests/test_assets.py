@@ -10,6 +10,8 @@ EXPECTED_SVGS = [
     ("hero-light.svg", "0 0 900 280"),
     ("pub-cocars-dark.svg", "0 0 900 156"),
     ("pub-cocars-light.svg", "0 0 900 156"),
+    ("pub-jcrd-survey-dark.svg", "0 0 900 156"),
+    ("pub-jcrd-survey-light.svg", "0 0 900 156"),
     ("divider-dark.svg", "0 0 900 16"),
     ("divider-light.svg", "0 0 900 16"),
 ]
@@ -65,6 +67,18 @@ def test_pub_cocars_svgs_content_and_palette():
         assert "Heterogeneous Knowledge Distillation" in content
 
 
+def test_pub_jcrd_survey_svgs_content_and_palette():
+    for theme, canvas, accent in (("dark", "#0D1117", "#3FB950"), ("light", "#FFFFFF", "#1A7F37")):
+        content = (ASSETS_DIR / f"pub-jcrd-survey-{theme}.svg").read_text(encoding="utf-8")
+        assert canvas in content
+        assert accent in content
+        assert "JCRD 2026" in content
+        assert "Knowledge Distillation in Visual Algorithms: A Survey" in content
+        assert "EI Indexed" in content
+        assert "10.7544/issn1000-1239.202440694" in content
+        assert not re.search(r"[\u4e00-\u9fff]", content), "Survey card must stay pure English"
+
+
 def test_unified_workflow_replaces_snake_yml():
     workflows_dir = REPO_ROOT / ".github" / "workflows"
     new_wf = workflows_dir / "profile-assets.yml"
@@ -114,6 +128,8 @@ def test_readme_links_and_constraints():
         "copilot-api-monitor",
     ):
         assert f"https://github.com/Bryce199805/{repo}" in readme
+
+    assert "https://crad.ict.ac.cn/article/doi/10.7544/issn1000-1239.202440694" in readme
 
     # Regression check: <source srcset="..."> must never contain unencoded commas
     # because HTML parsers split srcset candidates on ',' (truncating skillicons.dev URLs).
