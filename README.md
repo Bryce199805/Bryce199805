@@ -1,77 +1,103 @@
 <div align="center">
-
-<!-- Dynamic Typing Effect -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=Hey+%F0%9F%91%8B%2C+I'm+Bryce;Ph.D.+Candidate+%40+Harbin+Engineering+University)](https://git.io/typing-svg)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32" width="100%"/>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img src="./assets/hero-dark.svg" width="100%" alt="Bryce Yu — Ph.D. Candidate at Harbin Engineering University" />
+  </picture>
 </div>
 
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> About Me
+<br/>
 
-```yaml
-name: Bryce Yu
-role: Ph.D. Candidate
-institution: Harbin Engineering University
-location: Harbin, Heilongjiang, China
-research:
-  - Knowledge Distillation
-  - Model Compression
-  - Representation Learning
-motto: "Compress the model, not the ambition."
-```
+## 🔬 Research & Publications
 
 <div align="center">
-<table>
-<tr>
-<td width="50%" valign="top">
+  <a href="https://github.com/Bryce199805/CoCaRS">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/pub-cocars-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/pub-cocars-light.svg" />
+      <img src="./assets/pub-cocars-dark.svg" width="100%" alt="AAAI 2027 — CoCaRS: Correlation Calibration-Based Redundancy Suppression for Heterogeneous Knowledge Distillation" />
+    </picture>
+  </a>
+</div>
 
-### Currently
+<br/>
 
-- Pursuing **Ph.D.** in Computer Science
-- Deep diving into **Knowledge Distillation** & **Model Compression**
-- Academic blogs on [Awesome-Distillaion](https://github.com/Bryce199805/Awesome-Distillation)
-- Technical blogs on [technicalDoc](https://github.com/Bryce199805/technicalDoc)
-- Building shell utilities for Linux productivity
-
-</td>
-<td width="50%" valign="top">
-
-### Quick Facts
-
-- Pronouns: **He/Him**
-- Night owl 🦉
-- Coffee, tea & a little alcohol
-- Sports & music lover
-
-</td>
-</tr>
+<table width="100%">
+  <tr>
+    <td width="33.3%" valign="top">
+      <b><a href="https://github.com/Bryce199805/Awesome-Distillation">Awesome-Distillation</a></b><br/>
+      <code>Knowledge Distillation</code> <code>Notes</code><br/><br/>
+      Curated Knowledge Distillation papers, reading notes, and Ph.D. research archive.
+    </td>
+    <td width="33.3%" valign="top">
+      <b><a href="https://github.com/Bryce199805/ccf-journal">ccf-journal</a></b><br/>
+      <code>React 19</code> <code>TypeScript</code> <code>Tailwind</code><br/><br/>
+      Searchable CCF journal &amp; conference directory with IF, CAS/JCR partitions, tags &amp; sync.
+    </td>
+    <td width="33.3%" valign="top">
+      <b><a href="https://github.com/Bryce199805/paper-skills">paper-skills</a></b><br/>
+      <code>Python</code> <code>AI Skills</code> <code>CV/ML</code><br/><br/>
+      Portable AI CLI skill bundle for structured CV/ML/DL paper reading and peer-review workflows.
+    </td>
+  </tr>
 </table>
-</div>
-
----
-
-## Tech Stack
-
-<div align="center">
-
-**Languages:**&ensp;![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
-
-**DL / ML:**&ensp;![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![timm](https://img.shields.io/badge/timm-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/sklearn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-**Tools & Platforms:**&ensp;![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![OpenWrt](https://img.shields.io/badge/OpenWrt-00B5E2?style=flat-square&logo=openwrt&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-</div>
-
----
-
-## GitHub Analytics
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Bryce199805&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Bryce199805&theme=default&hide_border=true" />
-    <img src="https://streak-stats.demolab.com/?user=Bryce199805&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" width="100%" alt="" />
+  </picture>
+</div>
+
+## 🛠️ Engineering & Dev Tools
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Bryce199805/MemoPad">MemoPad</a></b>&ensp;·&ensp;<code>Go</code> <code>Vue 3</code> <code>Tauri 2</code><br/><br/>
+      Cross-platform desktop widget &amp; web manager for todos and countdowns with multi-device sync and bilingual EN/ZH UI.
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Bryce199805/shell-tools-lite">shell-tools-lite</a></b>&ensp;·&ensp;<code>Shell</code> <code>Linux</code> <code>GPU</code><br/><br/>
+      Lightweight, portable shell utilities for Linux productivity, GPU monitoring, process filtering, and background job control.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Bryce199805/technicalDoc">technicalDoc</a></b>&ensp;·&ensp;<code>130+ Docs</code> <code>9 Topics</code><br/><br/>
+      Structured engineering documentation covering Linux systems, C++, Node.js, networking, and infrastructure.
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Bryce199805/copilot-api-monitor">copilot-api-monitor</a></b>&ensp;·&ensp;<code>Vue 3</code> <code>Node.js</code> <code>Docker</code><br/><br/>
+      Unified dark-themed monitoring dashboard for managing multiple Copilot API accounts, quota usage, and available models.
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" width="100%" alt="" />
+  </picture>
+</div>
+
+## ⚡ Tech Stack
+
+<div align="center">
+  <sub><b>RESEARCH &amp; CORE</b></sub><br/><br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,cpp,go,bash,latex&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,cpp,go,bash,latex&theme=light" />
+    <img src="https://skillicons.dev/icons?i=py,pytorch,cpp,go,bash,latex&theme=dark" alt="Research and Core Tech Stack: Python, PyTorch, C++, Go, Bash, LaTeX" />
+  </picture>
+  <br/><br/>
+  <sub><b>ENGINEERING &amp; SYSTEMS</b></sub><br/><br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,vue,tauri,nodejs,linux,docker,git,vscode&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,react,vue,tauri,nodejs,linux,docker,git,vscode&theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts,react,vue,tauri,nodejs,linux,docker,git,vscode&theme=dark" alt="Engineering and Systems Tech Stack: TypeScript, React, Vue, Tauri, Node.js, Linux, Docker, Git, VS Code" />
   </picture>
 </div>
 
@@ -79,77 +105,46 @@ motto: "Compress the model, not the ambition."
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Bryce199805&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Bryce199805&theme=minimal&hide_border=true" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Bryce199805&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF" width="95%" alt="Activity Graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" width="100%" alt="" />
   </picture>
 </div>
 
----
-
-## Research Interests
-
-| | | |
-|:---:|:---:|:---:|
-| <img src="https://img.shields.io/badge/%E2%9C%A8_Knowledge_Distillation-58A6FF?style=for-the-badge" /> | <img src="https://img.shields.io/badge/%F0%9F%94%A7_Model_Compression-A371F7?style=for-the-badge" /> | <img src="https://img.shields.io/badge/%F0%9F%94%8D_Representation_Learning-3FB950?style=for-the-badge" /> |
-| Transfer knowledge from large models to compact ones | Make deep models smaller, faster, and more efficient | Learn meaningful and transferable feature representations |
-
----
-
-## Repositories & Quick Access
+## 📊 GitHub Analytics
 
 <div align="center">
-<table>
-<tr>
-<td align="center" width="50%">
-<h3><a href="https://github.com/Bryce199805/Awesome-Distillation">Awesome-Distillation</a></h3>
-<img src="https://img.shields.io/badge/Academic_Blogs-Paper_Notes_&_Insights-58A6FF?style=flat-square" /><br/>
-<sub>Paper reading notes and research insights</sub>
-</td>
-<td align="center" width="50%">
-<h3><a href="https://github.com/Bryce199805/technicalDoc">technicalDoc</a></h3>
-<img src="https://img.shields.io/badge/Technical_Blogs-Dev_Notes_&_Tutorials-F78166?style=flat-square" /><br/>
-<sub>Technical documentation and dev tutorials</sub>
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-<h3><a href="https://github.com/Bryce199805/shell-tools-lite">shell-tools-lite</a></h3>
-<img src="https://img.shields.io/badge/Linux_Utils-GPU_Monitor_&_Job_Control-3FB950?style=flat-square" /><br/>
-<sub>Lightweight shell utilities for Linux productivity</sub>
-</td>
-<td align="center" width="50%">
-<h3><a href="https://github.com/Bryce199805/UHKD">UHKD</a> &ensp;|&ensp; <a href="https://github.com/Bryce199805/RAKD">RAKD</a></h3>
-<img src="https://img.shields.io/badge/Research-Knowledge_Distillation-A371F7?style=flat-square" /><br/>
-<sub>Research projects on knowledge distillation</sub>
-</td>
-</tr>
-</table>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/output/github-analytics-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/output/github-analytics-light.svg" />
+    <img src="https://raw.githubusercontent.com/Bryce199805/Bryce199805/output/github-analytics-dark.svg" width="100%" alt="GitHub Analytics Dashboard" />
+  </picture>
+
+  <br/><br/>
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/output/github-snake-light.svg" />
+    <img src="https://raw.githubusercontent.com/Bryce199805/Bryce199805/output/github-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
+  </picture>
 </div>
 
----
-
-## Connect With Me
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" width="100%" alt="" />
+  </picture>
+</div>
 
 <div align="center">
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bryce199805@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bryce199805)
+<!-- Extendable Connect Section (ready for Google Scholar / ORCID / Blog) -->
+<a href="mailto:bryce199805@gmail.com"><img src="https://img.shields.io/badge/Email-bryce199805%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=58A6FF" alt="Email" /></a>
+&ensp;
+<a href="https://github.com/Bryce199805"><img src="https://img.shields.io/badge/GitHub-@Bryce199805-161B22?style=for-the-badge&logo=github&logoColor=A371F7" alt="GitHub" /></a>
+
+<br/><br/>
+<sub><i>Compress the model, not the ambition.</i></sub>
 
 </div>
-
----
-
-<div align="center">
-
-### Show some ❤️ by starring some of the repositories!
-
-<img src="https://komarev.com/ghpvc/?username=Bryce199805&style=for-the-badge&color=58A6FF&label=PROFILE+VIEWS" />
-
-<br/>
-
-![Snake animation](https://raw.githubusercontent.com/Bryce199805/Bryce199805/output/github-snake-dark.svg)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>

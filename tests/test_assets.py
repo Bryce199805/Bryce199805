@@ -76,3 +76,48 @@ def test_unified_workflow_replaces_snake_yml():
     assert "secrets.PROFILE_TOKEN || github.token" in content
     assert "target_branch: output" in content
 
+
+def test_readme_links_and_constraints():
+    readme = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
+
+    # All 6 local assets referenced
+    for filename, _ in EXPECTED_SVGS:
+        assert f"./assets/{filename}" in readme, f"README missing ./assets/{filename}"
+
+    # All 4 generated output-branch assets referenced
+    for generated in (
+        "github-analytics-dark.svg",
+        "github-analytics-light.svg",
+        "github-snake-dark.svg",
+        "github-snake-light.svg",
+    ):
+        assert f"Bryce199805/Bryce199805/output/{generated}" in readme
+
+    # Required 6:4 projects present
+    for repo in (
+        "CoCaRS",
+        "Awesome-Distillation",
+        "ccf-journal",
+        "paper-skills",
+        "MemoPad",
+        "shell-tools-lite",
+        "technicalDoc",
+        "copilot-api-monitor",
+    ):
+        assert f"https://github.com/Bryce199805/{repo}" in readme
+
+    # Forbidden legacy/excluded items absent
+    for forbidden in (
+        "RSD",
+        "/rsd",
+        "UHKD",
+        "RAKD",
+        "activity-graph",
+        "capsule-render",
+        "giphy.com",
+        "visualstudiocode",
+        "streak-stats.demolab.com",
+    ):
+        assert forbidden not in readme, f"Forbidden legacy reference found: {forbidden}"
+
+
