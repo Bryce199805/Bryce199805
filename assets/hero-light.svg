@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-label="Bryce Yu - Ph.D. Candidate at Harbin Engineering University - Knowledge Distillation Researcher">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="280" viewBox="0 0 900 280" role="img" aria-label="Bryce Yu - Ph.D. Candidate at Harbin Engineering University - Knowledge Distillation Researcher">
   <defs>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0969DA" stop-opacity="0.55"/>
@@ -148,17 +148,17 @@
     <!-- Animated Knowledge Particles -->
     <circle r="3.4" fill="#0969DA">
       <animateMotion dur="2.4s" repeatCount="indefinite" begin="0s">
-        <mpath href="#kdPathTop"/>
+        <mpath href="#kdPathTop" xlink:href="#kdPathTop"/>
       </animateMotion>
     </circle>
     <circle r="3.8" fill="#8250DF">
       <animateMotion dur="2.0s" repeatCount="indefinite" begin="0.5s">
-        <mpath href="#kdPathMid"/>
+        <mpath href="#kdPathMid" xlink:href="#kdPathMid"/>
       </animateMotion>
     </circle>
     <circle r="3.4" fill="#1A7F37">
       <animateMotion dur="2.6s" repeatCount="indefinite" begin="1.0s">
-        <mpath href="#kdPathBot"/>
+        <mpath href="#kdPathBot" xlink:href="#kdPathBot"/>
       </animateMotion>
     </circle>
 

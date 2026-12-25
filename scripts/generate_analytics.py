@@ -330,14 +330,19 @@ def _smooth_svg_path(points: list[tuple[float, float]]) -> str:
     return " ".join(parts)
 
 
+def _esc(value: object) -> str:
+    """XML-escape text and attribute values including quotes."""
+    return escape(str(value), {'"': "&quot;", "'": "&apos;"})
+
+
 def render_analytics_svg(stats: dict, theme: str = "dark") -> str:
     """Render unified Cyber-Research GitHub Analytics SVG (900x310)."""
     if theme not in PALETTES:
         raise ValueError(f"Unsupported theme: {theme}")
     p = PALETTES[theme]
 
-    username = escape(str(stats.get("username", "Bryce199805")))
-    updated = escape(str(stats.get("updated_utc", "")))
+    username = _esc(stats.get("username", "Bryce199805"))
+    updated = _esc(stats.get("updated_utc", ""))
     total_contrib = f"{int(stats.get('total_contributions', 0)):,}"
     curr_streak = f"{int(stats.get('current_streak', 0))}d"
     long_streak = f"{int(stats.get('longest_streak', 0))}d"
@@ -427,7 +432,7 @@ def render_analytics_svg(stats: dict, theme: str = "dark") -> str:
         )
 
     # Top Languages panel x=578..876, y=132..290
-    languages: list[dict] = list(stats.get("languages") or [])
+    languages: list[dict] = list(stats.get("languages") or [])[:6]
     bar_x, bar_y, bar_w, bar_h = 596.0, 174.0, 262.0, 10.0
     lang_parts: list[str] = []
     if not languages:
@@ -445,7 +450,7 @@ def render_analytics_svg(stats: dict, theme: str = "dark") -> str:
         for i, lang in enumerate(languages):
             pct = max(0.0, float(lang.get("percent", 0.0)))
             seg_w = (bar_w - (cursor_x - bar_x)) if i == len(languages) - 1 else bar_w * (pct / total_pct)
-            color = escape(str(lang.get("color") or p["primary"]))
+            color = _esc(lang.get("color") or p["primary"])
             lang_parts.append(
                 f'<rect x="{cursor_x:.2f}" y="{bar_y:.1f}" width="{max(seg_w, 0.0):.2f}" '
                 f'height="{bar_h:.1f}" fill="{color}" clip-path="url(#langBarClip)"/>'
@@ -453,15 +458,16 @@ def render_analytics_svg(stats: dict, theme: str = "dark") -> str:
             cursor_x += seg_w
 
         # 2 columns x 3 rows legend
-        for i, lang in enumerate(languages[:6]):
+        for i, lang in enumerate(languages):
             col = i % 2
             row = i // 2
             lx = 596 + col * 134
             ly = 208 + row * 28
-            color = escape(str(lang.get("color") or p["primary"]))
-            lname = escape(str(lang.get("name", "")))
-            if len(lname) > 11:
-                lname = lname[:10] + "…"
+            color = _esc(lang.get("color") or p["primary"])
+            raw_lname = str(lang.get("name", ""))
+            if len(raw_lname) > 11:
+                raw_lname = raw_lname[:10] + "…"
+            lname = _esc(raw_lname)
             lpct = f"{float(lang.get('percent', 0.0)):.1f}%"
             lang_parts.append(
                 f'<circle cx="{lx + 5}" cy="{ly - 3.5}" r="4.2" fill="{color}"/>'

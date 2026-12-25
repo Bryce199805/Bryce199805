@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img src="./assets/hero-dark.svg" width="100%" alt="Bryce Yu — Ph.D. Candidate at Harbin Engineering University" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/hero-light.svg" />
+    <img src="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/hero-dark.svg" width="100%" alt="Bryce Yu — Ph.D. Candidate at Harbin Engineering University" />
   </picture>
 </div>
 
@@ -13,9 +13,9 @@
 <div align="center">
   <a href="https://github.com/Bryce199805/CoCaRS">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/pub-cocars-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/pub-cocars-light.svg" />
-      <img src="./assets/pub-cocars-dark.svg" width="100%" alt="AAAI 2027 — CoCaRS: Correlation Calibration-Based Redundancy Suppression for Heterogeneous Knowledge Distillation" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/pub-cocars-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/pub-cocars-light.svg" />
+      <img src="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/pub-cocars-dark.svg" width="100%" alt="AAAI 2027 — CoCaRS: Correlation Calibration-Based Redundancy Suppression for Heterogeneous Knowledge Distillation" />
     </picture>
   </a>
 </div>
@@ -44,9 +44,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img src="./assets/divider-dark.svg" width="100%" alt="" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/divider-light.svg" />
+    <img src="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/divider-dark.svg" width="100%" alt="" />
   </picture>
 </div>
 
@@ -77,9 +77,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img src="./assets/divider-dark.svg" width="100%" alt="" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/divider-light.svg" />
+    <img src="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/divider-dark.svg" width="100%" alt="" />
   </picture>
 </div>
 
@@ -105,9 +105,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img src="./assets/divider-dark.svg" width="100%" alt="" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/divider-light.svg" />
+    <img src="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/divider-dark.svg" width="100%" alt="" />
   </picture>
 </div>
 
@@ -131,9 +131,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img src="./assets/divider-dark.svg" width="100%" alt="" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/divider-light.svg" />
+    <img src="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/divider-dark.svg" width="100%" alt="" />
   </picture>
 </div>
 

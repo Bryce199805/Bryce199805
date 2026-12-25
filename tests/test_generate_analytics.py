@@ -149,3 +149,17 @@ def test_cli_mock_generates_both_svgs_and_missing_token_fails(tmp_path, monkeypa
     monkeypatch.delenv("GITHUB_TOKEN", raising=False)
     rc_fail = main(["--username", "Bryce199805", "--output-dir", str(tmp_path)])
     assert rc_fail != 0
+
+
+def test_render_analytics_svg_escapes_truncated_language_and_attribute_quotes():
+    from scripts.generate_analytics import build_mock_stats, render_analytics_svg
+
+    stats = build_mock_stats('Bryce"199805')
+    stats["languages"] = [
+        {"name": "1234567&890", "color": '#3572A5" onload="x', "bytes": 100, "percent": 100.0},
+    ]
+    svg = render_analytics_svg(stats, theme="dark")
+    ET.fromstring(svg)
+    assert "&am…" not in svg
+    assert 'onload="x' not in svg
+

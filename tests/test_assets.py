@@ -48,6 +48,8 @@ def test_hero_svgs_content_and_palette():
         assert "Harbin Engineering University" in content
         assert "Knowledge Distillation" in content
         assert "Compress the model, not the ambition." in content
+        assert 'xmlns:xlink="http://www.w3.org/1999/xlink"' in content
+        assert 'xlink:href="#kdPathTop"' in content
 
 
 def test_pub_cocars_svgs_content_and_palette():
@@ -72,6 +74,8 @@ def test_unified_workflow_replaces_snake_yml():
     assert "Platane/snk/svg-only@v3" in content
     assert "dist/github-snake-dark.svg" in content
     assert "dist/github-snake-light.svg" in content
+    assert "color_snake=#58a6ff" in content
+    assert "color_snake=#0969da" in content
     assert "scripts/generate_analytics.py" in content
     assert "secrets.PROFILE_TOKEN || github.token" in content
     assert "target_branch: output" in content
@@ -80,9 +84,11 @@ def test_unified_workflow_replaces_snake_yml():
 def test_readme_links_and_constraints():
     readme = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
 
-    # All 6 local assets referenced
+    # All 6 local assets referenced via absolute raw GitHub URLs for profile README reliability
     for filename, _ in EXPECTED_SVGS:
-        assert f"./assets/{filename}" in readme, f"README missing ./assets/{filename}"
+        assert f"https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/{filename}" in readme, (
+            f"README missing raw main asset URL for {filename}"
+        )
 
     # All 4 generated output-branch assets referenced
     for generated in (
