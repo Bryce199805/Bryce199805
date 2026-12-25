@@ -1,0 +1,60 @@
+import re
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+ASSETS_DIR = REPO_ROOT / "assets"
+
+EXPECTED_SVGS = [
+    ("hero-dark.svg", "0 0 900 280"),
+    ("hero-light.svg", "0 0 900 280"),
+    ("pub-cocars-dark.svg", "0 0 900 156"),
+    ("pub-cocars-light.svg", "0 0 900 156"),
+    ("divider-dark.svg", "0 0 900 16"),
+    ("divider-light.svg", "0 0 900 16"),
+]
+
+
+def test_all_handcrafted_svgs_exist_and_parse():
+    for filename, expected_viewbox in EXPECTED_SVGS:
+        path = ASSETS_DIR / filename
+        assert path.exists(), f"Missing asset: {path}"
+        tree = ET.parse(path)
+        root = tree.getroot()
+        assert root.attrib.get("viewBox") == expected_viewbox, (
+            f"{filename} viewBox={root.attrib.get('viewBox')} != {expected_viewbox}"
+        )
+
+
+def test_svgs_comply_with_github_csp():
+    for filename, _ in EXPECTED_SVGS:
+        content = (ASSETS_DIR / filename).read_text(encoding="utf-8")
+        lowered = content.lower()
+        assert "<script" not in lowered, f"{filename} must not contain <script>"
+        assert "@import" not in lowered, f"{filename} must not contain @import"
+        # Strip standard SVG XML namespace declarations before checking remote URLs
+        without_xmlns = re.sub(r'xmlns(?::\w+)?="https?://[^"]+"', "", content)
+        assert "http://" not in without_xmlns and "https://" not in without_xmlns, (
+            f"{filename} must not load remote external URLs"
+        )
+
+
+def test_hero_svgs_content_and_palette():
+    for theme, canvas, primary in (("dark", "#0D1117", "#58A6FF"), ("light", "#FFFFFF", "#0969DA")):
+        content = (ASSETS_DIR / f"hero-{theme}.svg").read_text(encoding="utf-8")
+        assert canvas in content
+        assert primary in content
+        assert "Bryce Yu" in content
+        assert "Harbin Engineering University" in content
+        assert "Knowledge Distillation" in content
+        assert "Compress the model, not the ambition." in content
+
+
+def test_pub_cocars_svgs_content_and_palette():
+    for theme, canvas, primary in (("dark", "#0D1117", "#58A6FF"), ("light", "#FFFFFF", "#0969DA")):
+        content = (ASSETS_DIR / f"pub-cocars-{theme}.svg").read_text(encoding="utf-8")
+        assert canvas in content
+        assert primary in content
+        assert "AAAI 2027" in content
+        assert "CoCaRS" in content
+        assert "Heterogeneous Knowledge Distillation" in content

@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-label="Bryce Yu - Ph.D. Candidate at Harbin Engineering University - Knowledge Distillation Researcher">
+  <defs>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#30363D" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#A371F7" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F0F6FC"/>
+      <stop offset="55%" stop-color="#58A6FF"/>
+      <stop offset="100%" stop-color="#A371F7"/>
+    </linearGradient>
+    <linearGradient id="streamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A371F7"/>
+      <stop offset="55%" stop-color="#58A6FF"/>
+      <stop offset="100%" stop-color="#3FB950"/>
+    </linearGradient>
+    <linearGradient id="coreGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#58A6FF"/>
+      <stop offset="100%" stop-color="#A371F7"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="12%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="85%" cy="55%" r="48%">
+      <stop offset="0%" stop-color="#A371F7" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#58A6FF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="studentHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#A371F7" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#A371F7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#30363D" opacity="0.45"/>
+    </pattern>
+    <filter id="neonGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes flowDash {
+        from { stroke-dashoffset: 48; }
+        to { stroke-dashoffset: 0; }
+      }
+      .status-dot { animation: pulse 2.2s ease-in-out infinite; }
+      .cursor { animation: blink 1.1s step-end infinite; }
+      .flow-line { stroke-dasharray: 6 10; animation: flowDash 2.2s linear infinite; }
+      .n1 { animation: pulse 2.8s ease-in-out infinite; }
+      .n2 { animation: pulse 2.8s ease-in-out 0.7s infinite; }
+      .n3 { animation: pulse 2.8s ease-in-out 1.4s infinite; }
+    </style>
+  </defs>
+
+  <!-- Canvas & Ambient Backdrop -->
+  <rect width="900" height="280" rx="16" fill="#0D1117"/>
+  <rect x="0.75" y="0.75" width="898.5" height="278.5" rx="15.5" fill="#11161F"/>
+  <rect x="1" y="1" width="898" height="278" rx="15" fill="url(#dotGrid)"/>
+  <rect x="1" y="1" width="898" height="278" rx="15" fill="url(#glowLeft)"/>
+  <rect x="1" y="1" width="898" height="278" rx="15" fill="url(#glowRight)"/>
+  <rect x="0.75" y="0.75" width="898.5" height="278.5" rx="15.5" fill="none" stroke="url(#borderGrad)" stroke-width="1.3"/>
+
+  <!-- Left Identity Column -->
+  <!-- Live Status Pill -->
+  <g>
+    <rect x="36" y="28" width="360" height="26" rx="13" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <circle cx="52" cy="41" r="4" fill="#3FB950" class="status-dot" filter="url(#neonGlow)"/>
+    <text x="64" y="45" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="600" letter-spacing="0.7" fill="#E6EDF3">PH.D. CANDIDATE · HARBIN ENGINEERING UNIVERSITY</text>
+  </g>
+
+  <!-- Display Title -->
+  <text x="36" y="110" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.6" fill="url(#nameGrad)">Bryce Yu</text>
+  <text x="234" y="106" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="500" fill="#8B949E">@Bryce199805</text>
+
+  <!-- Subtitle -->
+  <text x="36" y="138" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#8B949E">Heterogeneous Knowledge Distillation Researcher &amp; Systems Builder</text>
+
+  <!-- Research Focus Pills -->
+  <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">
+    <rect x="36" y="158" width="160" height="28" rx="7" fill="#58A6FF" fill-opacity="0.12" stroke="#58A6FF" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="116" y="176" text-anchor="middle" fill="#79C0FF">Knowledge Distillation</text>
+
+    <rect x="204" y="158" width="136" height="28" rx="7" fill="#A371F7" fill-opacity="0.12" stroke="#A371F7" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="272" y="176" text-anchor="middle" fill="#D2A8FF">Model Compression</text>
+
+    <rect x="348" y="158" width="166" height="28" rx="7" fill="#3FB950" fill-opacity="0.12" stroke="#3FB950" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="431" y="176" text-anchor="middle" fill="#7EE787">Representation Learning</text>
+  </g>
+
+  <!-- Terminal Motto Strip -->
+  <g>
+    <rect x="36" y="206" width="478" height="38" rx="9" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+    <text x="52" y="229" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" fill="#3FB950">$</text>
+    <text x="68" y="229" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#E6EDF3">echo "Compress the model, not the ambition."</text>
+    <rect x="404" y="218" width="8" height="14" rx="1.5" fill="#58A6FF" class="cursor"/>
+  </g>
+
+  <!-- Subtle Vertical Separator -->
+  <line x1="534" y1="32" x2="534" y2="248" stroke="#30363D" stroke-width="1" stroke-dasharray="3 4" opacity="0.7"/>
+
+  <!-- Right Column: Animated Knowledge Distillation Neural Illustration -->
+  <g>
+    <!-- Micro Telemetry Labels -->
+    <text x="614" y="42" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#A371F7">TEACHER · DENSE</text>
+    <text x="808" y="42" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#58A6FF">STUDENT · CORE</text>
+    <text x="710" y="250" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8B949E">DISTILLATION FLOW · HETEROGENEOUS KD</text>
+
+    <!-- Teacher Internal Synapses (L1 -> L2 -> L3) -->
+    <g stroke="#A371F7" stroke-width="1" opacity="0.28">
+      <!-- L1(566) -> L2(614) -->
+      <line x1="566" y1="84" x2="614" y2="68"/>
+      <line x1="566" y1="84" x2="614" y2="105"/>
+      <line x1="566" y1="84" x2="614" y2="142"/>
+      <line x1="566" y1="122" x2="614" y2="68"/>
+      <line x1="566" y1="122" x2="614" y2="105"/>
+      <line x1="566" y1="122" x2="614" y2="142"/>
+      <line x1="566" y1="122" x2="614" y2="179"/>
+      <line x1="566" y1="162" x2="614" y2="105"/>
+      <line x1="566" y1="162" x2="614" y2="142"/>
+      <line x1="566" y1="162" x2="614" y2="179"/>
+      <line x1="566" y1="162" x2="614" y2="216"/>
+      <line x1="566" y1="200" x2="614" y2="142"/>
+      <line x1="566" y1="200" x2="614" y2="179"/>
+      <line x1="566" y1="200" x2="614" y2="216"/>
+      <!-- L2(614) -> L3(662) -->
+      <line x1="614" y1="68" x2="662" y2="96"/>
+      <line x1="614" y1="105" x2="662" y2="96"/>
+      <line x1="614" y1="105" x2="662" y2="142"/>
+      <line x1="614" y1="142" x2="662" y2="96"/>
+      <line x1="614" y1="142" x2="662" y2="142"/>
+      <line x1="614" y1="142" x2="662" y2="188"/>
+      <line x1="614" y1="179" x2="662" y2="142"/>
+      <line x1="614" y1="179" x2="662" y2="188"/>
+      <line x1="614" y1="216" x2="662" y2="188"/>
+    </g>
+
+    <!-- Distillation Curved Pathways (L3 -> Student Core) -->
+    <g fill="none">
+      <path id="kdPathTop" d="M 662 96 C 718 96, 742 126, 792 138" stroke="url(#streamGrad)" stroke-width="1.6" opacity="0.45"/>
+      <path id="kdPathMid" d="M 662 142 C 714 142, 746 142, 788 142" stroke="url(#streamGrad)" stroke-width="2" opacity="0.55"/>
+      <path id="kdPathBot" d="M 662 188 C 718 188, 742 158, 792 146" stroke="url(#streamGrad)" stroke-width="1.6" opacity="0.45"/>
+
+      <path d="M 662 96 C 718 96, 742 126, 792 138" stroke="#58A6FF" stroke-width="1.8" class="flow-line" opacity="0.85"/>
+      <path d="M 662 142 C 714 142, 746 142, 788 142" stroke="#79C0FF" stroke-width="2.2" class="flow-line" opacity="0.95"/>
+      <path d="M 662 188 C 718 188, 742 158, 792 146" stroke="#3FB950" stroke-width="1.8" class="flow-line" opacity="0.85"/>
+    </g>
+
+    <!-- Animated Knowledge Particles -->
+    <circle r="3.4" fill="#79C0FF" filter="url(#neonGlow)">
+      <animateMotion dur="2.4s" repeatCount="indefinite" begin="0s">
+        <mpath href="#kdPathTop"/>
+      </animateMotion>
+    </circle>
+    <circle r="4" fill="#FFFFFF" filter="url(#neonGlow)">
+      <animateMotion dur="2.0s" repeatCount="indefinite" begin="0.5s">
+        <mpath href="#kdPathMid"/>
+      </animateMotion>
+    </circle>
+    <circle r="3.4" fill="#7EE787" filter="url(#neonGlow)">
+      <animateMotion dur="2.6s" repeatCount="indefinite" begin="1.0s">
+        <mpath href="#kdPathBot"/>
+      </animateMotion>
+    </circle>
+
+    <!-- Teacher Nodes -->
+    <g>
+      <!-- L1 -->
+      <circle cx="566" cy="84" r="4.5" fill="#161B22" stroke="#A371F7" stroke-width="1.6" class="n1"/>
+      <circle cx="566" cy="122" r="4.5" fill="#161B22" stroke="#A371F7" stroke-width="1.6" class="n2"/>
+      <circle cx="566" cy="162" r="4.5" fill="#161B22" stroke="#A371F7" stroke-width="1.6" class="n3"/>
+      <circle cx="566" cy="200" r="4.5" fill="#161B22" stroke="#A371F7" stroke-width="1.6" class="n1"/>
+      <!-- L2 -->
+      <circle cx="614" cy="68" r="5" fill="#161B22" stroke="#D2A8FF" stroke-width="1.6" class="n2"/>
+      <circle cx="614" cy="105" r="5" fill="#A371F7" fill-opacity="0.35" stroke="#D2A8FF" stroke-width="1.6" class="n3"/>
+      <circle cx="614" cy="142" r="5.5" fill="#A371F7" fill-opacity="0.5" stroke="#E6EDF3" stroke-width="1.6" class="n1"/>
+      <circle cx="614" cy="179" r="5" fill="#A371F7" fill-opacity="0.35" stroke="#D2A8FF" stroke-width="1.6" class="n2"/>
+      <circle cx="614" cy="216" r="5" fill="#161B22" stroke="#D2A8FF" stroke-width="1.6" class="n3"/>
+      <!-- L3 -->
+      <circle cx="662" cy="96" r="5.5" fill="#161B22" stroke="#58A6FF" stroke-width="1.8" class="n2"/>
+      <circle cx="662" cy="142" r="6" fill="#58A6FF" fill-opacity="0.35" stroke="#79C0FF" stroke-width="1.8" class="n1"/>
+      <circle cx="662" cy="188" r="5.5" fill="#161B22" stroke="#3FB950" stroke-width="1.8" class="n3"/>
+    </g>
+
+    <!-- Student Compact Core -->
+    <g transform="translate(808, 142)">
+      <circle r="54" fill="url(#studentHalo)"/>
+      <circle r="40" fill="none" stroke="#58A6FF" stroke-width="1.2" stroke-dasharray="5 5" opacity="0.65">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="30" fill="none" stroke="#A371F7" stroke-width="1" stroke-dasharray="3 6" opacity="0.55">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="12s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Geometric Compact Hex Core -->
+      <polygon points="0,-22 19,-11 19,11 0,22 -19,11 -19,-11" fill="#161B22" stroke="url(#coreGrad)" stroke-width="2.2" filter="url(#neonGlow)"/>
+      <polygon points="0,-11 9.5,-5.5 9.5,5.5 0,11 -9.5,5.5 -9.5,-5.5" fill="url(#coreGrad)" opacity="0.88" class="n1"/>
+      <circle r="3.5" fill="#FFFFFF"/>
+    </g>
+  </g>
+</svg>
