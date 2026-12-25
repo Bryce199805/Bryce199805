@@ -8,10 +8,6 @@
       <stop offset="0%" stop-color="#A371F7"/>
       <stop offset="100%" stop-color="#58A6FF"/>
     </linearGradient>
-    <linearGradient id="titleAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#79C0FF"/>
-      <stop offset="100%" stop-color="#D2A8FF"/>
-    </linearGradient>
     <radialGradient id="cardGlow" cx="92%" cy="22%" r="48%">
       <stop offset="0%" stop-color="#A371F7" stop-opacity="0.22"/>
       <stop offset="55%" stop-color="#58A6FF" stop-opacity="0.08"/>
@@ -48,7 +44,7 @@
 
   <!-- Paper Title -->
   <text x="28" y="72" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#E6EDF3">CoCaRS: Correlation Calibration-Based Redundancy Suppression</text>
-  <text x="28" y="98" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="url(#titleAccent)">for Heterogeneous Knowledge Distillation</text>
+  <text x="28" y="98" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#E6EDF3">for Heterogeneous Knowledge Distillation</text>
 
   <!-- Bottom Metadata Chips -->
   <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">

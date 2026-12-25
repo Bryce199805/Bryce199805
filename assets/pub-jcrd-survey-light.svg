@@ -8,10 +8,6 @@
       <stop offset="0%" stop-color="#1A7F37"/>
       <stop offset="100%" stop-color="#0969DA"/>
     </linearGradient>
-    <linearGradient id="subAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#1A7F37"/>
-      <stop offset="100%" stop-color="#0969DA"/>
-    </linearGradient>
     <radialGradient id="cardGlow" cx="92%" cy="22%" r="48%">
       <stop offset="0%" stop-color="#1A7F37" stop-opacity="0.11"/>
       <stop offset="55%" stop-color="#0969DA" stop-opacity="0.05"/>
@@ -47,7 +43,7 @@
 
   <!-- Paper Title & Citation -->
   <text x="28" y="72" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F2328">Knowledge Distillation in Visual Algorithms: A Survey</text>
-  <text x="28" y="97" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="url(#subAccent)">Journal of Computer Research and Development · 2026, 63(1): 90–122</text>
+  <text x="28" y="97" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#57606A">Journal of Computer Research and Development · 2026, 63(1): 90–122</text>
 
   <!-- Bottom Metadata Chips -->
   <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">
