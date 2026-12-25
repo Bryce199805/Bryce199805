@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="280" viewBox="0 0 900 280" role="img" aria-label="Bryce Yu - Ph.D. Candidate at Harbin Engineering University - Knowledge Distillation Researcher">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="280" viewBox="0 0 900 280" role="img" aria-label="Bryce - Ph.D. Candidate at Harbin Engineering University - Knowledge Distillation Researcher">
   <defs>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.65"/>
@@ -82,11 +82,11 @@
   </g>
 
   <!-- Display Title -->
-  <text x="36" y="110" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.6" fill="url(#nameGrad)">Bryce Yu</text>
-  <text x="234" y="106" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="500" fill="#8B949E">@Bryce199805</text>
+  <text x="36" y="102" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.3" fill="url(#nameGrad)">Hi, I'm Bryce</text>
+  <text x="220" y="101" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="500" fill="#8B949E">@Bryce199805</text>
 
   <!-- Subtitle -->
-  <text x="36" y="138" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#8B949E">Heterogeneous Knowledge Distillation Researcher &amp; Systems Builder</text>
+  <text x="36" y="132" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#8B949E">Computer Vision &amp; Deep Learning Researcher · Systems Builder</text>
 
   <!-- Research Focus Pills -->
   <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">
@@ -105,7 +105,7 @@
     <rect x="36" y="206" width="478" height="38" rx="9" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
     <text x="52" y="229" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" fill="#3FB950">$</text>
     <text x="68" y="229" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#E6EDF3">echo "Compress the model, not the ambition."</text>
-    <rect x="404" y="218" width="8" height="14" rx="1.5" fill="#58A6FF" class="cursor"/>
+    <rect x="412" y="218" width="8" height="14" rx="1.5" fill="#58A6FF" class="cursor"/>
   </g>
 
   <!-- Subtle Vertical Separator -->
@@ -116,7 +116,7 @@
     <!-- Micro Telemetry Labels -->
     <text x="614" y="42" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#A371F7">TEACHER · DENSE</text>
     <text x="808" y="42" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#58A6FF">STUDENT · CORE</text>
-    <text x="710" y="250" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8B949E">DISTILLATION FLOW · HETEROGENEOUS KD</text>
+    <text x="710" y="250" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8B949E">TEACHER → STUDENT · KNOWLEDGE DISTILLATION</text>
 
     <!-- Teacher Internal Synapses (L1 -> L2 -> L3) -->
     <g stroke="#A371F7" stroke-width="1" opacity="0.28">

@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/hero-light.svg" />
-    <img src="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/hero-dark.svg" width="100%" alt="Bryce Yu — Ph.D. Candidate at Harbin Engineering University" />
+    <img src="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/hero-dark.svg" width="100%" alt="Bryce — Ph.D. Candidate at Harbin Engineering University" />
   </picture>
 </div>
 
@@ -86,19 +86,28 @@
 ## ⚡ Tech Stack
 
 <div align="center">
-  <sub><b>RESEARCH &amp; CORE</b></sub><br/><br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,cpp,go,bash,latex&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,cpp,go,bash,latex&theme=light" />
-    <img src="https://skillicons.dev/icons?i=py,pytorch,cpp,go,bash,latex&theme=dark" alt="Research and Core Tech Stack: Python, PyTorch, C++, Go, Bash, LaTeX" />
-  </picture>
-  <br/><br/>
-  <sub><b>ENGINEERING &amp; SYSTEMS</b></sub><br/><br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,vue,tauri,nodejs,linux,docker,git,vscode&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,react,vue,tauri,nodejs,linux,docker,git,vscode&theme=light" />
-    <img src="https://skillicons.dev/icons?i=ts,react,vue,tauri,nodejs,linux,docker,git,vscode&theme=dark" alt="Engineering and Systems Tech Stack: TypeScript, React, Vue, Tauri, Node.js, Linux, Docker, Git, VS Code" />
-  </picture>
+  <table width="100%">
+    <tr>
+      <td align="center" width="42%" valign="top">
+        <sub><b>RESEARCH &amp; CORE</b></sub><br/><br/>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Ccpp%2Cgo%2Cbash%2Clatex&amp;theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Ccpp%2Cgo%2Cbash%2Clatex&amp;theme=light" />
+          <img src="https://skillicons.dev/icons?i=py%2Cpytorch%2Ccpp%2Cgo%2Cbash%2Clatex&amp;theme=dark" alt="Research and Core Tech Stack: Python, PyTorch, C++, Go, Bash, LaTeX" />
+        </picture><br/>
+        <sub>Python · PyTorch · C++ · Go · Bash · LaTeX</sub>
+      </td>
+      <td align="center" width="58%" valign="top">
+        <sub><b>ENGINEERING &amp; SYSTEMS</b></sub><br/><br/>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cvue%2Ctauri%2Cnodejs%2Clinux%2Cdocker%2Cgit%2Cvscode&amp;theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cvue%2Ctauri%2Cnodejs%2Clinux%2Cdocker%2Cgit%2Cvscode&amp;theme=light" />
+          <img src="https://skillicons.dev/icons?i=ts%2Creact%2Cvue%2Ctauri%2Cnodejs%2Clinux%2Cdocker%2Cgit%2Cvscode&amp;theme=dark" alt="Engineering and Systems Tech Stack: TypeScript, React, Vue, Tauri, Node.js, Linux, Docker, Git, VS Code" />
+        </picture><br/>
+        <sub>TypeScript · React · Vue · Tauri · Node.js · Linux · Docker · Git · VS Code</sub>
+      </td>
+    </tr>
+  </table>
 </div>
 
 <br/>

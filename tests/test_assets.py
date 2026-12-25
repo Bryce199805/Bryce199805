@@ -44,9 +44,12 @@ def test_hero_svgs_content_and_palette():
         content = (ASSETS_DIR / f"hero-{theme}.svg").read_text(encoding="utf-8")
         assert canvas in content
         assert primary in content
-        assert "Bryce Yu" in content
+        assert "Hi, I'm Bryce" in content
+        assert "Bryce Yu" not in content
+        assert 'font-size="44"' not in content
         assert "Harbin Engineering University" in content
         assert "Knowledge Distillation" in content
+        assert "heterogeneous" not in content.lower()
         assert "Compress the model, not the ambition." in content
         assert 'xmlns:xlink="http://www.w3.org/1999/xlink"' in content
         assert 'xlink:href="#kdPathTop"' in content
@@ -111,6 +114,11 @@ def test_readme_links_and_constraints():
         "copilot-api-monitor",
     ):
         assert f"https://github.com/Bryce199805/{repo}" in readme
+
+    # Regression check: <source srcset="..."> must never contain unencoded commas
+    # because HTML parsers split srcset candidates on ',' (truncating skillicons.dev URLs).
+    for srcset_val in re.findall(r'srcset="([^"]+)"', readme):
+        assert "," not in srcset_val, f"Unencoded comma in srcset breaks GitHub rendering: {srcset_val}"
 
     # Forbidden legacy/excluded items absent
     for forbidden in (
