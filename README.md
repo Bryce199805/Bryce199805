@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/hero-light.svg" />
-    <img src="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/hero-dark.svg" width="100%" alt="Bryce — Ph.D. Candidate at Harbin Engineering University" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/hero-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/hero-light.svg?v=2" />
+    <img src="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/hero-dark.svg?v=2" width="100%" alt="Bryce — Ph.D. Candidate at Harbin Engineering University" />
   </picture>
 </div>
 
@@ -13,9 +13,9 @@
 <div align="center">
   <a href="https://github.com/Bryce199805/CoCaRS">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/pub-cocars-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/pub-cocars-light.svg" />
-      <img src="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/pub-cocars-dark.svg" width="100%" alt="AAAI 2027 — CoCaRS: Correlation Calibration-Based Redundancy Suppression for Heterogeneous Knowledge Distillation" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/pub-cocars-dark.svg?v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/pub-cocars-light.svg?v=2" />
+      <img src="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/pub-cocars-dark.svg?v=2" width="100%" alt="AAAI 2027 — CoCaRS: Correlation Calibration-Based Redundancy Suppression for Heterogeneous Knowledge Distillation" />
     </picture>
   </a>
 
@@ -23,9 +23,9 @@
 
   <a href="https://crad.ict.ac.cn/article/doi/10.7544/issn1000-1239.202440694">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/pub-jcrd-survey-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/pub-jcrd-survey-light.svg" />
-      <img src="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/pub-jcrd-survey-dark.svg" width="100%" alt="JCRD 2026 — Knowledge Distillation in Visual Algorithms: A Survey" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/pub-jcrd-survey-dark.svg?v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/pub-jcrd-survey-light.svg?v=2" />
+      <img src="https://raw.githubusercontent.com/Bryce199805/Bryce199805/main/assets/pub-jcrd-survey-dark.svg?v=2" width="100%" alt="JCRD 2026 — Knowledge Distillation in Visual Algorithms: A Survey" />
     </picture>
   </a>
 </div>
