@@ -58,3 +58,21 @@ def test_pub_cocars_svgs_content_and_palette():
         assert "AAAI 2027" in content
         assert "CoCaRS" in content
         assert "Heterogeneous Knowledge Distillation" in content
+
+
+def test_unified_workflow_replaces_snake_yml():
+    workflows_dir = REPO_ROOT / ".github" / "workflows"
+    new_wf = workflows_dir / "profile-assets.yml"
+    old_wf = workflows_dir / "snake.yml"
+
+    assert new_wf.exists(), "Missing .github/workflows/profile-assets.yml"
+    assert not old_wf.exists(), "Old .github/workflows/snake.yml must be removed"
+
+    content = new_wf.read_text(encoding="utf-8")
+    assert "Platane/snk/svg-only@v3" in content
+    assert "dist/github-snake-dark.svg" in content
+    assert "dist/github-snake-light.svg" in content
+    assert "scripts/generate_analytics.py" in content
+    assert "secrets.PROFILE_TOKEN || github.token" in content
+    assert "target_branch: output" in content
+
