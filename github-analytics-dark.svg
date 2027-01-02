@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" role="img" aria-label="GitHub Analytics for Bryce199805">
+  <defs>
+    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A371F7"/>
+      <stop offset="50%" stop-color="#58A6FF"/>
+      <stop offset="100%" stop-color="#3FB950"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx="15%" cy="0%" r="55%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="lineGlow" x="-10%" y="-20%" width="120%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="langBarClip">
+      <rect x="596.0" y="174.0" width="262.0" height="10.0" rx="5"/>
+    </clipPath>
+    <style>
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .live-dot { animation: pulseDot 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect width="900" height="310" rx="14" fill="#0D1117"/>
+  <rect x="0.75" y="0.75" width="898.5" height="308.5" rx="13.5" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="308" rx="13" fill="url(#topGlow)"/>
+
+  <!-- Header -->
+  <circle cx="32" cy="28" r="4.5" fill="#3FB950" class="live-dot"/>
+  <text x="45" y="32" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2" fill="#E6EDF3">GITHUB ANALYTICS</text>
+  <text x="196" y="32" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#8B949E">· @Bryce199805</text>
+  <text x="876" y="32" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8B949E">UPDATED 2027-01-02 UTC</text>
+
+  <!-- KPI Row -->
+  
+    <g transform="translate(24, 52)">
+      <rect width="204" height="66" rx="10" fill="#11161D" stroke="#30363D" stroke-width="1"/>
+      <rect x="1" y="1" width="202" height="3" rx="1.5" fill="#58A6FF" opacity="0.85"/>
+      <text x="14" y="25" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#8B949E">TOTAL CONTRIBUTIONS</text>
+      <text x="14" y="51" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#E6EDF3">5,983</text>
+    </g>
+    <g transform="translate(240, 52)">
+      <rect width="204" height="66" rx="10" fill="#11161D" stroke="#30363D" stroke-width="1"/>
+      <rect x="1" y="1" width="202" height="3" rx="1.5" fill="#3FB950" opacity="0.85"/>
+      <text x="14" y="25" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#8B949E">CURRENT STREAK</text>
+      <text x="14" y="51" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#E6EDF3">12d</text>
+    </g>
+    <g transform="translate(456, 52)">
+      <rect width="204" height="66" rx="10" fill="#11161D" stroke="#30363D" stroke-width="1"/>
+      <rect x="1" y="1" width="202" height="3" rx="1.5" fill="#A371F7" opacity="0.85"/>
+      <text x="14" y="25" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#8B949E">LONGEST STREAK</text>
+      <text x="14" y="51" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#E6EDF3">164d</text>
+    </g>
+    <g transform="translate(672, 52)">
+      <rect width="204" height="66" rx="10" fill="#11161D" stroke="#30363D" stroke-width="1"/>
+      <rect x="1" y="1" width="202" height="3" rx="1.5" fill="#F78166" opacity="0.85"/>
+      <text x="14" y="25" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#8B949E">REPOS / STARS</text>
+      <text x="14" y="51" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#E6EDF3">13 / ★11</text>
+    </g>
+
+  <!-- Left Panel: 60-Day Activity Curve -->
+  <rect x="24" y="132" width="538" height="158" rx="10" fill="#11161D" stroke="#30363D" stroke-width="1"/>
+  <text x="40" y="154" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#E6EDF3">60-DAY CONTRIBUTION ACTIVITY</text>
+  <text x="546" y="154" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#58A6FF">Peak: 37</text>
+  <line x1="60.0" y1="172.0" x2="542.0" y2="172.0" stroke="#21262D" stroke-width="1" stroke-dasharray="3 3"/><text x="52.0" y="175.5" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">37</text><line x1="60.0" y1="218.0" x2="542.0" y2="218.0" stroke="#21262D" stroke-width="1" stroke-dasharray="3 3"/><text x="52.0" y="221.5" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">18</text><line x1="60.0" y1="264.0" x2="542.0" y2="264.0" stroke="#21262D" stroke-width="1" stroke-dasharray="3 3"/><text x="52.0" y="267.5" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">0</text>
+  <path d="M 60.00 245.41 C 64.08 245.41, 64.08 254.70, 68.17 254.70 C 72.25 254.70, 72.25 261.68, 76.34 261.68 C 80.42 261.68, 80.42 247.73, 84.51 247.73 C 88.59 247.73, 88.59 247.73, 92.68 247.73 C 96.76 247.73, 96.76 243.08, 100.85 243.08 C 104.93 243.08, 104.93 233.78, 109.02 233.78 C 113.10 233.78, 113.10 231.46, 117.19 231.46 C 121.27 231.46, 121.27 210.54, 125.36 210.54 C 129.44 210.54, 129.44 178.00, 133.53 178.00 C 137.61 178.00, 137.61 250.05, 141.69 250.05 C 145.78 250.05, 145.78 222.16, 149.86 222.16 C 153.95 222.16, 153.95 233.78, 158.03 233.78 C 162.12 233.78, 162.12 210.54, 166.20 210.54 C 170.29 210.54, 170.29 240.76, 174.37 240.76 C 178.46 240.76, 178.46 219.84, 182.54 219.84 C 186.63 219.84, 186.63 250.05, 190.71 250.05 C 194.80 250.05, 194.80 261.68, 198.88 261.68 C 202.97 261.68, 202.97 247.73, 207.05 247.73 C 211.14 247.73, 211.14 231.46, 215.22 231.46 C 219.31 231.46, 219.31 217.51, 223.39 217.51 C 227.47 217.51, 227.47 240.76, 231.56 240.76 C 235.64 240.76, 235.64 261.68, 239.73 261.68 C 243.81 261.68, 243.81 243.08, 247.90 243.08 C 251.98 243.08, 251.98 243.08, 256.07 243.08 C 260.15 243.08, 260.15 240.76, 264.24 240.76 C 268.32 240.76, 268.32 219.84, 272.41 219.84 C 276.49 219.84, 276.49 252.38, 280.58 252.38 C 284.66 252.38, 284.66 236.11, 288.75 236.11 C 292.83 236.11, 292.83 236.11, 296.92 236.11 C 301.00 236.11, 301.00 247.73, 305.08 247.73 C 309.17 247.73, 309.17 222.16, 313.25 222.16 C 317.34 222.16, 317.34 257.03, 321.42 257.03 C 325.51 257.03, 325.51 240.76, 329.59 240.76 C 333.68 240.76, 333.68 252.38, 337.76 252.38 C 341.85 252.38, 341.85 233.78, 345.93 233.78 C 350.02 233.78, 350.02 231.46, 354.10 231.46 C 358.19 231.46, 358.19 229.14, 362.27 229.14 C 366.36 229.14, 366.36 245.41, 370.44 245.41 C 374.53 245.41, 374.53 236.11, 378.61 236.11 C 382.69 236.11, 382.69 247.73, 386.78 247.73 C 390.86 247.73, 390.86 238.43, 394.95 238.43 C 399.03 238.43, 399.03 250.05, 403.12 250.05 C 407.20 250.05, 407.20 240.76, 411.29 240.76 C 415.37 240.76, 415.37 250.05, 419.46 250.05 C 423.54 250.05, 423.54 259.35, 427.63 259.35 C 431.71 259.35, 431.71 264.00, 435.80 264.00 C 439.88 264.00, 439.88 252.38, 443.97 252.38 C 448.05 252.38, 448.05 243.08, 452.14 243.08 C 456.22 243.08, 456.22 233.78, 460.31 233.78 C 464.39 233.78, 464.39 233.78, 468.47 233.78 C 472.56 233.78, 472.56 224.49, 476.64 224.49 C 480.73 224.49, 480.73 226.81, 484.81 226.81 C 488.90 226.81, 488.90 229.14, 492.98 229.14 C 497.07 229.14, 497.07 189.62, 501.15 189.62 C 505.24 189.62, 505.24 259.35, 509.32 259.35 C 513.41 259.35, 513.41 208.22, 517.49 208.22 C 521.58 208.22, 521.58 257.03, 525.66 257.03 C 529.75 257.03, 529.75 243.08, 533.83 243.08 C 537.92 243.08, 537.92 264.00, 542.00 264.00 L 542.00 264.00 L 60.00 264.00 Z" fill="url(#areaGrad)"/>
+  <path d="M 60.00 245.41 C 64.08 245.41, 64.08 254.70, 68.17 254.70 C 72.25 254.70, 72.25 261.68, 76.34 261.68 C 80.42 261.68, 80.42 247.73, 84.51 247.73 C 88.59 247.73, 88.59 247.73, 92.68 247.73 C 96.76 247.73, 96.76 243.08, 100.85 243.08 C 104.93 243.08, 104.93 233.78, 109.02 233.78 C 113.10 233.78, 113.10 231.46, 117.19 231.46 C 121.27 231.46, 121.27 210.54, 125.36 210.54 C 129.44 210.54, 129.44 178.00, 133.53 178.00 C 137.61 178.00, 137.61 250.05, 141.69 250.05 C 145.78 250.05, 145.78 222.16, 149.86 222.16 C 153.95 222.16, 153.95 233.78, 158.03 233.78 C 162.12 233.78, 162.12 210.54, 166.20 210.54 C 170.29 210.54, 170.29 240.76, 174.37 240.76 C 178.46 240.76, 178.46 219.84, 182.54 219.84 C 186.63 219.84, 186.63 250.05, 190.71 250.05 C 194.80 250.05, 194.80 261.68, 198.88 261.68 C 202.97 261.68, 202.97 247.73, 207.05 247.73 C 211.14 247.73, 211.14 231.46, 215.22 231.46 C 219.31 231.46, 219.31 217.51, 223.39 217.51 C 227.47 217.51, 227.47 240.76, 231.56 240.76 C 235.64 240.76, 235.64 261.68, 239.73 261.68 C 243.81 261.68, 243.81 243.08, 247.90 243.08 C 251.98 243.08, 251.98 243.08, 256.07 243.08 C 260.15 243.08, 260.15 240.76, 264.24 240.76 C 268.32 240.76, 268.32 219.84, 272.41 219.84 C 276.49 219.84, 276.49 252.38, 280.58 252.38 C 284.66 252.38, 284.66 236.11, 288.75 236.11 C 292.83 236.11, 292.83 236.11, 296.92 236.11 C 301.00 236.11, 301.00 247.73, 305.08 247.73 C 309.17 247.73, 309.17 222.16, 313.25 222.16 C 317.34 222.16, 317.34 257.03, 321.42 257.03 C 325.51 257.03, 325.51 240.76, 329.59 240.76 C 333.68 240.76, 333.68 252.38, 337.76 252.38 C 341.85 252.38, 341.85 233.78, 345.93 233.78 C 350.02 233.78, 350.02 231.46, 354.10 231.46 C 358.19 231.46, 358.19 229.14, 362.27 229.14 C 366.36 229.14, 366.36 245.41, 370.44 245.41 C 374.53 245.41, 374.53 236.11, 378.61 236.11 C 382.69 236.11, 382.69 247.73, 386.78 247.73 C 390.86 247.73, 390.86 238.43, 394.95 238.43 C 399.03 238.43, 399.03 250.05, 403.12 250.05 C 407.20 250.05, 407.20 240.76, 411.29 240.76 C 415.37 240.76, 415.37 250.05, 419.46 250.05 C 423.54 250.05, 423.54 259.35, 427.63 259.35 C 431.71 259.35, 431.71 264.00, 435.80 264.00 C 439.88 264.00, 439.88 252.38, 443.97 252.38 C 448.05 252.38, 448.05 243.08, 452.14 243.08 C 456.22 243.08, 456.22 233.78, 460.31 233.78 C 464.39 233.78, 464.39 233.78, 468.47 233.78 C 472.56 233.78, 472.56 224.49, 476.64 224.49 C 480.73 224.49, 480.73 226.81, 484.81 226.81 C 488.90 226.81, 488.90 229.14, 492.98 229.14 C 497.07 229.14, 497.07 189.62, 501.15 189.62 C 505.24 189.62, 505.24 259.35, 509.32 259.35 C 513.41 259.35, 513.41 208.22, 517.49 208.22 C 521.58 208.22, 521.58 257.03, 525.66 257.03 C 529.75 257.03, 529.75 243.08, 533.83 243.08 C 537.92 243.08, 537.92 264.00, 542.00 264.00" fill="none" stroke="url(#lineGrad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" filter="url(#lineGlow)"/>
+  <circle cx="133.53" cy="178.00" r="4.5" fill="#0D1117" stroke="#58A6FF" stroke-width="2.2"/>
+  <text x="141.53" y="182.00" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#58A6FF">37</text>
+  <text x="60.0" y="280.0" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">11-05</text><text x="223.4" y="280.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">11-25</text><text x="386.8" y="280.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">12-15</text><text x="542.0" y="280.0" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#8B949E">01-03</text>
+
+  <!-- Right Panel: Top Languages -->
+  <rect x="578" y="132" width="298" height="158" rx="10" fill="#11161D" stroke="#30363D" stroke-width="1"/>
+  <text x="596" y="154" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#E6EDF3">TOP LANGUAGES</text>
+  <text x="858" y="154" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#8B949E">PUBLIC REPOS</text>
+  <rect x="596.00" y="174.0" width="119.88" height="10.0" fill="#555555" clip-path="url(#langBarClip)"/><rect x="715.88" y="174.0" width="67.53" height="10.0" fill="#f34b7d" clip-path="url(#langBarClip)"/><rect x="783.40" y="174.0" width="29.58" height="10.0" fill="#f1e05a" clip-path="url(#langBarClip)"/><rect x="812.98" y="174.0" width="16.23" height="10.0" fill="#3178c6" clip-path="url(#langBarClip)"/><rect x="829.21" y="174.0" width="15.44" height="10.0" fill="#00ADD8" clip-path="url(#langBarClip)"/><rect x="844.65" y="174.0" width="13.35" height="10.0" fill="#3572A5" clip-path="url(#langBarClip)"/><circle cx="601" cy="204.5" r="4.2" fill="#555555"/><text x="611" y="208" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E6EDF3">C</text><text x="720" y="208" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8B949E">45.8%</text><circle cx="735" cy="204.5" r="4.2" fill="#f34b7d"/><text x="745" y="208" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E6EDF3">C++</text><text x="854" y="208" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8B949E">25.8%</text><circle cx="601" cy="232.5" r="4.2" fill="#f1e05a"/><text x="611" y="236" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E6EDF3">JavaScript</text><text x="720" y="236" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8B949E">11.3%</text><circle cx="735" cy="232.5" r="4.2" fill="#3178c6"/><text x="745" y="236" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E6EDF3">TypeScript</text><text x="854" y="236" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8B949E">6.2%</text><circle cx="601" cy="260.5" r="4.2" fill="#00ADD8"/><text x="611" y="264" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E6EDF3">Go</text><text x="720" y="264" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8B949E">5.9%</text><circle cx="735" cy="260.5" r="4.2" fill="#3572A5"/><text x="745" y="264" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#E6EDF3">Python</text><text x="854" y="264" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8B949E">5.1%</text>
+</svg>
